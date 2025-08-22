@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>Profile Card Generator</h1>
+
+        <div class="content-wrapper">
+            <div class="form-container">
+                <h2>Enter Your Information</h2>
+                <form id="profile-form">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="ex. Van Luci" required>
+
+                    <label for="job-title">Job Title:</label>
+                    <input type="text" id="job-title" placeholder="ex. Web Developer" required>
+
+                    <label for="bio">Bio:</label>
+                    <textarea id="bio" placeholder="A short description about yourself..."></textarea>
+                    
+                    <label for="profile-picture">Profile Picture:</label>
+                    <input type="file" id="profile-picture" accept="image/*">
+
+                    <label for="card-color">Favorite Color:</label>
+                    <input type="color" id="card-color" value="#ff8a80">
+
+                    <button type="submit">Generate Profile Card</button>
+                </form>
+            </div>
+
+            <div class="card-display-area">
+                <h2>Your Profile Card</h2>
+                <div id="profile-card" class="card">
+                    <img id="card-img" src="https://via.placeholder.com/100" alt="Profile Picture">
+                    <div class="card-content">
+                        <h3 id="card-name">Your Name</h3>
+                        <p id="card-job-title">Your Job Title</p>
+                        <p id="card-bio">Your bio will appear here.</p>
+                        <div class="like-section">
+                            <button id="like-btn">❤️ Like</button>
+                            <span id="like-count">0 likes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
